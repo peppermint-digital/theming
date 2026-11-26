@@ -68,6 +68,17 @@ Der Cookie `theme` wird vom Dienstanbieter aus der Verschlüsselung genommen.
 
 `resources/css/themes/standard.css` setzt auf `:root` die Variablen `--schrift-sans` und `--schrift-ueberschrift`.
 
+#### Radius-Skala — bewusste Abweichung je Produkt
+
+Ein Preset bringt nur `--radius`; die Stufen rechnet das Produkt in `@theme` daraus. Welche Faktoren, entscheidet das Produkt — denn sein `standard` muss sein heutiges Aussehen behalten:
+
+| Produkt | sm | md | lg | xl | 2xl | 3xl | 4xl | Grund |
+|---|---|---|---|---|---|---|---|---|
+| Manager | 0.6 | 0.8 | 1 | 1.4 | 1.8 | 2.2 | 2.6 | shadcn-Skala (#10236, dort sichtbar mit eingeführt) |
+| AI Brain | 0.6 | 0.8 | 1 | 1.2 | 1.6 | 2.4 | 3.2 | bei `--radius: 0.625rem` pixelgleich zu vorher (6/8/10 px, Tailwind-Vorgaben 12/16/24/32 px) — Bastian 26.11.2026: „Wir behalten aber unser Design“ |
+
+Die gemeinsamen Themes sehen deshalb in beiden Produkten bei Farben und Schrift gleich aus, bei den großen Rundungen (`xl`..`4xl`) um wenige Pixel verschieden. Das ist Absicht, kein Fehler.
+
 ### React (Produkt)
 
 ```tsx
