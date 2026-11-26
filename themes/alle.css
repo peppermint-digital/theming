@@ -1,0 +1,9 @@
+/*
+ * Die gemeinsamen Theme-Steckplaetze aller Produkte. ERZEUGT von
+ * theme:einspielen --paket aus steckplaetze.json — nicht von Hand
+ * aendern. Jedes Produkt bindet diese Datei ueber seine eigene
+ * Sammeldatei ein.
+ */
+@import './ruhig.css';
+@import './warm.css';
+@import './blau.css';

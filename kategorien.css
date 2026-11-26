@@ -1,0 +1,84 @@
+/*
+ * Kategorie-Tokens: die Symbolfarben der Arten (Benachrichtigungen,
+ * Posteingang …). Aus dem Manager (#10236 F18), seit #10305 hier, damit
+ * jedes Produkt dieselben Werte fuehrt statt einer Kopie.
+ *
+ * Reihenfolge: blue 1, cyan 2, gray 3, green 4, indigo 5, orange 6,
+ * purple 7, red 8, teal 9, yellow 10. Werte = die bisherigen Tailwind-Werte
+ * (hell 600, Flaeche 50, Rand 100; dunkel 400, Flaeche 950, Rand 900);
+ * einzige Ausnahme yellow hell: 700 statt 600, sonst 2,93:1 auf Weiss
+ * (WCAG 1.4.11 verlangt 3:1). Die Pakete lesen sie als
+ * text-[color:var(--kategorie-N,<tailwind-wert>)] — ein Produkt ohne diese
+ * Datei sieht also exakt dasselbe.
+ *
+ * Ein Steckplatz darf sie unter data-theme ueberschreiben. Bewacht von
+ * Peppermint\Theming\Testing\Waechter::kategorien().
+ *
+ * Einbinden VOR den eigenen Tokens des Produkts:
+ *     @import '@peppermint-digital/theming/kategorien.css';
+ */
+:root {
+    --kategorie-1: oklch(0.546 0.245 262.881);
+    --kategorie-1-flaeche: oklch(0.97 0.014 254.604);
+    --kategorie-1-rand: oklch(0.932 0.032 255.585);
+    --kategorie-2: oklch(0.609 0.126 221.723);
+    --kategorie-2-flaeche: oklch(0.984 0.019 200.873);
+    --kategorie-2-rand: oklch(0.956 0.045 203.388);
+    --kategorie-3: oklch(0.446 0.03 256.802);
+    --kategorie-3-flaeche: oklch(0.985 0.002 247.839);
+    --kategorie-3-rand: oklch(0.967 0.003 264.542);
+    --kategorie-4: oklch(0.627 0.194 149.214);
+    --kategorie-4-flaeche: oklch(0.982 0.018 155.826);
+    --kategorie-4-rand: oklch(0.962 0.044 156.743);
+    --kategorie-5: oklch(0.511 0.262 276.966);
+    --kategorie-5-flaeche: oklch(0.962 0.018 272.314);
+    --kategorie-5-rand: oklch(0.93 0.034 272.788);
+    --kategorie-6: oklch(0.646 0.222 41.116);
+    --kategorie-6-flaeche: oklch(0.98 0.016 73.684);
+    --kategorie-6-rand: oklch(0.954 0.038 75.164);
+    --kategorie-7: oklch(0.558 0.288 302.321);
+    --kategorie-7-flaeche: oklch(0.977 0.014 308.299);
+    --kategorie-7-rand: oklch(0.946 0.033 307.174);
+    --kategorie-8: oklch(0.577 0.245 27.325);
+    --kategorie-8-flaeche: oklch(0.971 0.013 17.38);
+    --kategorie-8-rand: oklch(0.936 0.032 17.717);
+    --kategorie-9: oklch(0.6 0.118 184.704);
+    --kategorie-9-flaeche: oklch(0.984 0.014 180.72);
+    --kategorie-9-rand: oklch(0.953 0.051 180.801);
+    --kategorie-10: oklch(0.554 0.135 66.442);
+    --kategorie-10-flaeche: oklch(0.987 0.026 102.212);
+    --kategorie-10-rand: oklch(0.973 0.071 103.193);
+}
+
+.dark {
+    --kategorie-1: oklch(0.707 0.165 254.624);
+    --kategorie-1-flaeche: oklch(0.282 0.091 267.935);
+    --kategorie-1-rand: oklch(0.379 0.146 265.522);
+    --kategorie-2: oklch(0.789 0.154 211.53);
+    --kategorie-2-flaeche: oklch(0.302 0.056 229.695);
+    --kategorie-2-rand: oklch(0.398 0.07 227.392);
+    --kategorie-3: oklch(0.707 0.022 261.325);
+    --kategorie-3-flaeche: oklch(0.13 0.028 261.692);
+    --kategorie-3-rand: oklch(0.21 0.034 264.665);
+    --kategorie-4: oklch(0.792 0.209 151.711);
+    --kategorie-4-flaeche: oklch(0.266 0.065 152.934);
+    --kategorie-4-rand: oklch(0.393 0.095 152.535);
+    --kategorie-5: oklch(0.673 0.182 276.935);
+    --kategorie-5-flaeche: oklch(0.257 0.09 281.288);
+    --kategorie-5-rand: oklch(0.359 0.144 278.697);
+    --kategorie-6: oklch(0.75 0.183 55.934);
+    --kategorie-6-flaeche: oklch(0.266 0.079 36.259);
+    --kategorie-6-rand: oklch(0.408 0.123 38.172);
+    --kategorie-7: oklch(0.714 0.203 305.504);
+    --kategorie-7-flaeche: oklch(0.291 0.149 302.717);
+    --kategorie-7-rand: oklch(0.381 0.176 304.987);
+    --kategorie-8: oklch(0.704 0.191 22.216);
+    --kategorie-8-flaeche: oklch(0.258 0.092 26.042);
+    --kategorie-8-rand: oklch(0.396 0.141 25.723);
+    --kategorie-9: oklch(0.777 0.152 181.912);
+    --kategorie-9-flaeche: oklch(0.277 0.046 192.524);
+    --kategorie-9-rand: oklch(0.386 0.063 188.416);
+    --kategorie-10: oklch(0.852 0.199 91.936);
+    --kategorie-10-flaeche: oklch(0.286 0.066 53.813);
+    --kategorie-10-rand: oklch(0.421 0.095 57.708);
+}

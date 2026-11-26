@@ -1,0 +1,56 @@
+{
+    "name": "@peppermint-digital/theming",
+    "version": "0.1.0",
+    "description": "Theme-Steckplaetze in jedem Produkt gleich: die gemeinsamen Themes (Ruhig, Warm, Blau), die Kategorie-Tokens und die Auswahl unter Einstellungen > Darstellung. Gegenstueck zum PHP-Paket peppermint/theming.",
+    "license": "MIT",
+    "type": "module",
+    "main": "./dist/index.js",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        },
+        "./kategorien.css": "./kategorien.css",
+        "./themes/*": "./themes/*"
+    },
+    "files": [
+        "dist",
+        "themes",
+        "kategorien.css"
+    ],
+    "scripts": {
+        "build": "tsup",
+        "dev": "tsup --watch",
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run",
+        "prepare": "npm run build"
+    },
+    "peerDependencies": {
+        "@inertiajs/react": "^3",
+        "react": "^18 || ^19",
+        "react-dom": "^18 || ^19"
+    },
+    "dependencies": {
+        "@fontsource-variable/figtree": "^5.3.0",
+        "@fontsource-variable/geist": "^5.3.0",
+        "@fontsource-variable/lora": "^5.3.0",
+        "@fontsource-variable/nunito-sans": "^5.3.0"
+    },
+    "devDependencies": {
+        "@inertiajs/react": "^3.7.1",
+        "@testing-library/react": "^16.3.0",
+        "@types/react": "^19.3.0",
+        "@types/react-dom": "^19.3.0",
+        "jsdom": "^30.0.1",
+        "react": "^19.3.0",
+        "react-dom": "^19.3.0",
+        "tsup": "^8.0.0",
+        "typescript": "^5.4.0",
+        "vitest": "^5.0.0"
+    },
+    "allowScripts": {
+        "esbuild@0.27.7": true
+    }
+}
